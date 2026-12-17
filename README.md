@@ -1,0 +1,2 @@
+# Stakeglit
+Jackpot strike spin 
